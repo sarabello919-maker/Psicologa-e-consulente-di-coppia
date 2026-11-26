@@ -299,7 +299,7 @@ div h2{
 /* FIORE */
 .fiore-card .fiore-img {
     width: 100%;
-    max-width: 210px; /* Modifica questo valore per ridimensionare il fiore */
+    max-width: 190px; /* Modifica questo valore per ridimensionare il fiore */
     display: block;
     margin: 0 auto;
     filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.4));
@@ -328,7 +328,7 @@ div h2{
     
     font-weight: bold;
     text-transform: uppercase;
-    font-size: 1.5rem;
+    font-size: 24px;
     color: #336699;
     width: 100%;
     text-align: center;

@@ -1,0 +1,680 @@
+
+@font-face{
+    font-family:'Mulish-Bold';
+    src: url('../font/Mulish-Bold.ttf')
+}
+
+
+
+@font-face{
+    font-family:'Mulish-SemiBold';
+    src: url('../font/Mulish-SemiBold.ttf')
+}
+
+
+@font-face{
+    font-family:'Mulish-Regular';
+    src: url('../font/Mulish-Regular.ttf')
+}
+/*------------------------------------------------------------------*/
+
+body{
+    margin: 0;
+    padding: 0;
+    padding-top: 90px;
+    background-color: #fff !important;
+}
+
+
+.logo-link,
+.nav-menu{
+        font-family:'Mulish-Bold', sans-serif !important;
+}
+
+
+h1,
+h2{
+    font-family:'Mulish-SemiBold', sans-serif !important;
+}
+
+
+
+p{
+    font-family:'Mulish-Regular', sans-serif !important;
+}
+
+/*------------------------------------------------------------------*/
+
+/* Rende l'header fisso in alto sullo schermo */
+.header-sfondo-creativo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #336699;
+    z-index: 1000; /* Assicura che l'header stia sempre sopra agli altri contenuti */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); /* Un'ombra leggera per staccarlo dalla pagina */
+}
+
+
+.header-container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    max-width: 1200px;               
+    margin: 0 auto;                 
+    padding: 15px 30px; 
+}
+
+
+.logo-link {
+    text-decoration: none;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;   
+}
+
+.logo-text .nome {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;            
+    transition: color 0.2s ease;
+}
+
+
+.logo-link:hover .nome {
+    color: #66cccc;
+}
+
+.logo-text .professione {
+    color: #ccc;
+    letter-spacing: 0.5px;
+    margin-top: 2px;
+}
+
+ul {
+    display: flex;         
+    align-items: center;    
+    flex-wrap: nowrap;      
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;                     
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+    position: relative;
+    padding-bottom: 4px;
+}
+
+nav ul li a:hover{
+    color:  #66cccc;
+}
+
+.bottone-principale {
+    display: inline-block;
+    margin-top: 0;                    
+    padding: 8px 20px;  
+    background-color:  #3399cc;         
+    border: 2px solid #3399cc;
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 20px;             
+    transition: 0.3s ease;
+    white-space: nowrap;              
+}
+
+.bottone-principale:hover {
+    background-color: transparent;
+    color:  #66cccc;
+    border: 2px solid #66cccc;
+}
+
+
+.hamburger {
+    display: none; /* Nascosto su desktop */
+    background: none;
+    border: none;
+    font-size: 26px;
+    color:  #fff;
+    cursor: pointer;
+    padding: 5px;
+}
+
+
+/*-------------------------------------------*/
+
+.presentazione {
+    background-color:   #d5d5d4;
+    margin-top: 120px !important; /* Spinge giù l'intero blocco distaccandolo dall'header fisso */
+    padding-top: 80px; /* Spazio interno opzionale */
+}
+
+.presentazione h1 {
+    color: #336699;
+}
+
+.professione-sezione{
+    color: #555 !important;
+}
+.bottone-percorso {
+    background-color: #6699cc;
+    text-decoration: none;
+    border: 2px solid #6699cc!important;
+    color: #fff;
+}
+
+
+.bottone-percorso:hover {
+    background-color: transparent !important;
+    color: #336699 !important;
+    border: 2px solid #336699 !important;
+}
+
+.img-presentazione {
+    max-width: 200px;
+    width: 350px;
+    height: auto;
+}
+
+
+div h2{
+    color: #3399cc;
+    font-size: 25px;
+}
+
+.testo{
+    font-size: 18px;
+}
+
+.sezione-fioritura {
+    background-color: #3399cc;
+    width: 100%;
+    margin-top: -50px; /* Tira su la sezione eliminando la fascia bianca (regola i pixel se serve) */
+}
+
+#terapia {
+    margin-top: 60px;
+}
+
+.sezione-sedute {
+    color: #3399cc;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.testo p {
+    color: #222;
+}
+
+.ombra {
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.25) !important;
+}
+
+/*-------------------------------------------*/
+
+.contenuto-nascondibile {
+    display: none;
+}
+
+/* Quando si attiva, lo mostra */
+.contenuto-nascondibile.attivo {
+    display: block;
+}
+
+/* Rende la foto cliccabile visivamente */
+.cursor-pointer {
+    cursor: pointer;
+}
+
+
+.btn-scopri {
+    background-color: #6699cc;  
+    color: #fff;                 
+    border: 2px solid #6699cc;    
+    box-shadow: none !important;     
+    outline: none !important;        
+    border-radius: 20px;            
+    padding: 5px 20px; 
+    transition: all 0.3s ease;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+.btn-scopri:hover {
+    border: 2px solid #336699;
+    background-color: transparent;               
+    color: #336699;  
+}
+
+
+/* Di base mostra il testo e nascondi la X */
+.btn-scopri .testo-chiudi {
+    display: none;
+}
+.btn-scopri .testo-apri {
+    display: inline;
+}
+
+/* Quando il bottone è aperto, nascondi il testo e mostra la X */
+.btn-scopri.aperto .testo-apri {
+    display: none;
+}
+.btn-scopri.aperto .testo-chiudi {
+    display: inline;
+}
+
+
+/*-------------------------------------------*/
+.titolo-fiori {
+    font-size: 25px;
+    color: #336699;
+    font-style: italic;
+}
+
+.fiore-card {
+    position: relative;
+    cursor: pointer;
+    min-height: 220px;
+    min-width: 180px;   
+    padding: 20px;     
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* FIORE */
+.fiore-card .fiore-img {
+    width: 100%;
+    max-width: 210px; /* Modifica questo valore per ridimensionare il fiore */
+    display: block;
+    margin: 0 auto;
+    filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.4));
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    pointer-events: none; /* Impedisce all'immagine di trattenere il mouse o creare ritardi */
+    position: relative;
+    z-index: 2;
+}
+
+.fiore-card.attivo .fiore-img {
+    opacity: 0;
+    visibility: hidden;
+}
+
+/* PAROLA */
+.fiore-card .parola {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    color: #336699;
+    width: 100%;
+    text-align: center;
+    margin: 0;
+}
+
+.fiore-card.attivo .parola {
+    opacity: 1;
+    visibility: visible;
+}
+
+.fiore-card .parola .sotto-frase {
+    text-transform: none !important; /* Annulla il maiuscolo ereditato */
+    font-size: 18px;                
+    font-weight: normal;             /* Toglie il grassetto ereditato */
+    color: #555;                    
+    margin-top: 5px;
+    font-style: italic;
+}
+/*--------------fiori-----------------------------*/
+
+.sezione-contatti {
+    padding: 50px 0;
+}
+
+.sezione-contatti h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #3399cc;
+}
+
+.sezione-contatti .contatto {
+    text-align: center;
+    padding: 20px;
+}
+
+.sezione-contatti .contatto h4 {
+    margin-bottom: 12px;
+    color: #3399cc !important;
+    font-size: 23px;
+    transition: color 0.2s ease;
+}
+
+.sezione-contatto .contatto p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+/*---------------------------------------------------------------------*/
+
+/* Stile delle cornici dei contatti */
+.card-contatto {
+    background: #336699;
+    border: 2px solid #888;
+    border-radius: 16px;
+    padding: 2.5rem 1.5rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Sottile linea decorativa superiore che si illumina al passaggio */
+.card-contatto::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #b3e2e8, #76ddff);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* Effetto al passaggio del mouse (Hover) */
+.card-contatto:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1) !important;
+    border-color: transparent;
+}
+
+.card-contatto:hover::before {
+    opacity: 1;
+}
+
+/* Gestione dei link interni (impedisce la sottolineatura e mantiene il centro) */
+.card-contatto a {
+    color: inherit;
+    text-decoration: none !important;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* Animazione e colore delle icone */
+.card-contatto i {
+    color: #fff;
+    transition: transform 0.3s ease;
+}
+
+.card-contatto:hover i {
+    transform: scale(1.15);
+}
+
+/* Tipografia */
+.card-contatto h4 {
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    color: #fff;
+}
+
+.card-contatto p {
+    color: #fff;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/*-------------chiude contatti--------------------*/
+
+iframe {
+    display: block;
+    margin-bottom: 0;
+}
+
+/*--elimina lo spazio vuoto sottostante alla mappa--*/
+
+footer {
+    background-color: #336699;
+    margin: 0;
+    padding: 30px 15px; 
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    text-align: center;
+}
+
+.footer-container {
+    color: #fff;
+    font-size: 17px;
+    line-height: 1.6; /* Aumenta la leggibilità tra le righe di testo */
+}
+
+.footer-container p {
+    margin-bottom: 12px;
+}
+
+
+.footer-container > p:last-of-type {
+    margin-bottom: 0; 
+}
+
+.footer-container p a,
+.crediti a {
+    text-decoration: none;
+    transition: color 0.2s ease; 
+}
+
+.footer-container p a {
+    color: #fff;
+}
+
+.footer-container a:hover,
+.crediti a:hover {
+    color:#999;
+}
+
+.separator {
+    margin: 0 6px; /* Spazia il separatore | dai link */
+}
+
+footer hr {
+    border: none;
+    border-top: 3px solid #ccc;
+    margin: 20px 0; 
+}
+
+.crediti {
+    color: #ccc;
+    font-size: 16px;
+    margin-top: 15px; 
+}
+
+.crediti p {
+    margin-bottom: 8px;
+}
+
+.crediti div {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px; 
+}
+
+.crediti a {
+    color: #ccc;
+}
+
+/*-----------------------Responsive-----------------------------------------*/
+
+
+/* Laptop e desktop piccoli */
+@media (max-width: 1024px) {
+    .header-container {
+        padding: 15px 20px;
+    }
+
+    .nav-menu ul {
+        gap: 18px;
+    }
+}
+
+/* Tablet e schermi più piccoli (Menu Hamburger e layout unificato) */
+@media (max-width: 991.98px) {
+    .header-container {
+        padding: 15px 23px;
+    }
+
+    .hamburger {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%; /* Si posiziona alla fine dell'header */
+        left: 0;
+        width: 100%;
+        box-shadow: 0 10px 15px rgba(0, 0, 0, 0.05);
+        z-index: 1000;
+    }
+
+    .nav-menu.active {
+        display: block;
+    }
+
+    .nav-menu ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 20px;
+        margin: 0;
+        list-style: none;
+        background-color: rgba(78, 121, 173, 0.95);
+
+    }
+}
+
+
+@media (max-width: 991.98px) {
+    /* Mette in colonna testo e foto della sezione Chi Siamo */
+    #chisono, .chi-siamo, .sezione-chi-siamo {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #chisono .row, .chi-siamo .row, .sezione-chi-siamo .row {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+    }
+
+    #chisono .col, .chi-siamo .col, .sezione-chi-siamo .col,
+    #chisono [class*="col-"], .chi-siamo [class*="col-"] {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+
+    /* Rende i due box dei percorsi larghi al 100% e impilati, senza toccare i fiori */
+    #terapia > .col-md-6 {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 991.98px) and (min-width: 769px) {
+    .sezione-contatti .contatto p {
+        word-break: break-all; /* Spezza l'email se è troppo lunga per la colonna */
+        font-size: 15px;      /* Riduce leggermente il testo per farlo star comodo */
+    }
+}
+
+
+
+@media (max-width: 768px) {
+    .sezione-contatti .row {
+        flex-direction: column !important;
+    }
+    .sezione-contatti .contatto {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+        margin-bottom: 25px;
+    }
+}
+
+
+@media (max-width: 576px) {
+    .header-sfondo-creativo {
+        width: 100%;
+        left: 0;
+        right: 0;
+    }
+
+    .header-container {
+        width: 100%;
+        padding: 12px 15px;
+        margin: 0;
+    }
+
+    .sezione-hero {
+        width: 100%;
+        max-width: 100%;
+        height: 400px;
+        background-position: center 30%; 
+    }
+}
+/*---------------------Risolve un problema----------------------------------------------------------------*/
+
+/* Aggiunge uno spazio di sicurezza per evitare che l'header fisso copra le sezioni */
+html {
+    scroll-padding-top: 90px; /* Regola questo valore in base all'altezza esatta del tuo header (es. 80px o 90px) */
+    scroll-behavior: smooth;  /* Rende lo scorrimento fluido e bello da vedere */
+}
+
+
+/* Correzione globale per evitare che padding e bordi aumentino la larghezza dello schermo */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* Evita scorrimenti orizzontali indesiderati e bordi bianchi su mobile */
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+/*------------------------------------------------------------------------------------------------------------------------*/
